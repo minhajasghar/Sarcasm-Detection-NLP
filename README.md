@@ -1,6 +1,6 @@
 # Sarcasm Detector
 
-A simple and lightweight web app built with Flask that detects sarcasm in text using a machine learning model.
+A web application built with Flask that detects sarcasm in text using a machine learning model.
 
 
 ---
